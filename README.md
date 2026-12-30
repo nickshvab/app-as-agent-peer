@@ -4,6 +4,8 @@ Your script writes to a Claude Code session that is already running, and can wai
 
 One file, no dependencies, made to be read: [app-as-agent-peer.js](app-as-agent-peer.js).
 
+How we came to it, from a shared text file to this: [How our Claude Code agents talk to each other and to programs](https://nickshvab.com/blog/agents-talk-to-each-other).
+
 **Tried with real sessions only on Windows 11 and only with Claude Code 2.1.358.** The session files, the message format and the way answers come back are undocumented, and any update may break them. Not affiliated with or endorsed by Anthropic.
 
 - **Requirements.** Node.js 20 or later, and a running Claude Code session with a name.
