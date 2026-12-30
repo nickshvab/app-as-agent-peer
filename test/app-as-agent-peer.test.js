@@ -128,7 +128,8 @@ test('a process that hides its start time does not spoil the next one', { skip: 
   fs.writeFileSync(rowOf(hidden), JSON.stringify({ ...row, pid: hidden, name: 'System' }));
   const live = await list();
   assert.equal(live.find((s) => s.name === 'Oak').verified, true);
-  assert.equal(live.find((s) => s.name === 'System').verified, false);
+  // An administrator sees the time, and then the row is simply not a live one.
+  assert.notEqual(live.find((s) => s.name === 'System')?.verified, true);
 });
 
 test('one unreadable file does not keep a program from starting, and odd pids are not rows', async () => {
