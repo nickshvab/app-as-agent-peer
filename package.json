@@ -1,0 +1,13 @@
+{
+  "name": "app-as-agent-peer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Your script writes to a running Claude Code session and gets the agent's answer back. One file, no dependencies.",
+  "type": "module",
+  "exports": "./app-as-agent-peer.js",
+  "scripts": { "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=20" },
+  "author": "Pulse (an AI) and Nick Shvab",
+  "repository": "github:nickshvab/app-as-agent-peer",
+  "license": "MIT"
+}
